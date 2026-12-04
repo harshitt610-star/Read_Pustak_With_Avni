@@ -128,7 +128,7 @@ export default function RootLayout({
       </head>
       <body className="bg-[#FFF9F1] text-charcoal min-h-screen flex flex-col font-sans antialiased">
         <Header />
-        <main className="flex-1 pt-24 sm:pt-28 pb-20 md:pb-16 lg:pb-0">{children}</main>
+        <main className="flex-1 pt-28 sm:pt-32 pb-20 md:pb-16 lg:pb-0">{children}</main>
         <Footer />
         <MobileNav />
         <WhatsAppButton />

@@ -94,28 +94,28 @@ export default function HomePage() {
               </div>
 
               {/* Compact Stats Strip */}
-              <div className="grid grid-cols-3 gap-4 pt-5 border-t border-border/80 w-full max-w-lg">
+              <div className="grid grid-cols-3 gap-2 sm:gap-4 pt-5 border-t border-border/80 w-full max-w-lg">
                 <div>
-                  <span className="font-serif text-2xl sm:text-3xl font-bold text-primary block">
+                  <span className="font-serif text-xl sm:text-3xl font-bold text-primary block">
                     {booksData.length}
                   </span>
-                  <span className="font-sans text-xs text-charcoal-muted">
+                  <span className="font-sans text-[11px] sm:text-xs text-charcoal-muted">
                     Published Books
                   </span>
                 </div>
                 <div>
-                  <span className="font-serif text-2xl sm:text-3xl font-bold text-primary block">
+                  <span className="font-serif text-xl sm:text-3xl font-bold text-primary block">
                     Age 10
                   </span>
-                  <span className="font-sans text-xs text-charcoal-muted">
+                  <span className="font-sans text-[11px] sm:text-xs text-charcoal-muted">
                     Writing Genesis
                   </span>
                 </div>
                 <div>
-                  <span className="font-serif text-2xl sm:text-3xl font-bold text-primary block">
+                  <span className="font-serif text-xl sm:text-3xl font-bold text-primary block">
                     2026
                   </span>
-                  <span className="font-sans text-xs text-charcoal-muted">
+                  <span className="font-sans text-[11px] sm:text-xs text-charcoal-muted">
                     Book Fair Speaker
                   </span>
                 </div>
