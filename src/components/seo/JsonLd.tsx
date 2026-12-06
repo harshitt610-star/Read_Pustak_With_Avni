@@ -27,7 +27,7 @@ export const WebsiteAndOrgJsonLd: React.FC = () => {
         paymentAccepted: "Cash, UPI, Credit Card, Net Banking",
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Gomti Nagar",
+          streetAddress: "1/114, Vastu Khand, Gomti Nagar",
           addressLocality: "Lucknow",
           addressRegion: "Uttar Pradesh",
           postalCode: "226010",
@@ -36,8 +36,8 @@ export const WebsiteAndOrgJsonLd: React.FC = () => {
         hasMap: "https://maps.app.goo.gl/XgpLQEVKXNjpvNNn8?g_st=aw",
         geo: {
           "@type": "GeoCoordinates",
-          latitude: 26.8467,
-          longitude: 80.9462,
+          latitude: 26.862410,
+          longitude: 81.020348,
         },
         openingHoursSpecification: [
           {

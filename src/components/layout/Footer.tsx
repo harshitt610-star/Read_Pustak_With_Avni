@@ -172,7 +172,7 @@ const FooterComponent: React.FC = () => {
                   className="hover:text-gold transition-colors"
                   aria-label="Google Maps location of Read Pustak with Avni"
                 >
-                  Gomti Nagar, Lucknow, India
+                  1/114, Vastu Khand, Gomti Nagar, Lucknow, India
                 </a>
               </div>
               <div className="flex items-center gap-2.5">

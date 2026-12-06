@@ -104,11 +104,11 @@ export default function ContactPage() {
                       rel="noopener noreferrer"
                       className="text-charcoal-muted hover:text-gold transition-colors inline-flex items-center gap-1.5"
                     >
-                      <span>Gomti Nagar, Lucknow, India</span>
-                      <ExternalLink className="w-3 h-3 text-gold" />
+                      <span>1/114, Vastu Khand, Gomti Nagar, Lucknow, India</span>
+                      <ExternalLink className="w-3 h-3 text-gold shrink-0" />
                     </a>
                     <span className="text-xs text-charcoal-subtle pt-0.5">
-                      Publishing &amp; Community Operations
+                      26.8624° N, 81.0203° E • Publishing &amp; Community Operations
                     </span>
                   </div>
                 </div>

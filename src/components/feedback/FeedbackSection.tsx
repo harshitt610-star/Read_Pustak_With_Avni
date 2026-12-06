@@ -302,7 +302,7 @@ export const FeedbackSection: React.FC<FeedbackSectionProps> = ({
                   Read Pustak with Avni
                 </h4>
                 <p className="font-sans text-xs text-white/80 leading-relaxed">
-                  Gomti Nagar, Lucknow, Uttar Pradesh 226010, India.
+                  1/114, Vastu Khand, Gomti Nagar, Lucknow, Uttar Pradesh 226010, India.
                 </p>
               </div>
 
