@@ -246,6 +246,30 @@ const FooterComponent: React.FC = () => {
             <span className="text-gold">Avni Chaturvedi &amp; Neena Chaturvedi</span>
           </div>
         </div>
+
+        {/* Website & Portfolio Enquiries Attribution */}
+        <div className="mt-6 pt-6 border-t border-white/10 flex justify-center">
+          <a
+            href="https://www.readpustakwithavni.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex flex-wrap items-center justify-center gap-3 px-4 py-2 rounded-full hover:bg-white/[0.05] transition-colors group text-center"
+          >
+            <Image
+              src="/images/logo.png"
+              alt="Read Pustak with Avni logo"
+              width={34}
+              height={34}
+              className="rounded-full shrink-0 bg-white ring-1 ring-gold/40"
+            />
+            <span className="text-xs sm:text-sm font-sans text-gold/90 group-hover:text-gold transition-colors">
+              Created by <strong className="font-semibold text-white">Read Pustak with Avni</strong>{" "}
+              <span className="text-white/40 mx-1">•</span>{" "}
+              For portfolio-related enquiries:{" "}
+              <span className="underline underline-offset-4">www.readpustakwithavni.com</span>
+            </span>
+          </a>
+        </div>
       </div>
     </footer>
   );
