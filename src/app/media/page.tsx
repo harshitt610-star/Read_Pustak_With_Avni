@@ -23,13 +23,13 @@ export const metadata: Metadata = {
   description:
     "Explore verified newspaper clippings (Dainik Jagran, Inext), media features, author speech videos, and photo moments of 13-year-old author Avni Chaturvedi in Lucknow, India.",
   alternates: {
-    canonical: "https://readpustak.com/media",
+    canonical: "https://www.readpustakwithavni.com/media",
   },
   openGraph: {
     title: "Media & Press Room | Read Pustak with Avni",
     description:
       "Verified print coverage, newspaper articles, event videos, and memorable author moments of young author Avni Chaturvedi.",
-    url: "https://readpustak.com/media",
+    url: "https://www.readpustakwithavni.com/media",
     images: [
       {
         url: "/images/media/newspaper-young-writers.jpg",

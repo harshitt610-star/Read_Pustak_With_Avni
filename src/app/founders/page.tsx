@@ -14,13 +14,13 @@ export const metadata: Metadata = {
   description:
     "Meet young author Avni Chaturvedi and educator Neena Chaturvedi, founders of Read Pustak Publications in Gomti Nagar, Lucknow, India.",
   alternates: {
-    canonical: "https://readpustak.com/founders",
+    canonical: "https://www.readpustakwithavni.com/founders",
   },
   openGraph: {
     title: "Meet the Founders | Read Pustak Publications",
     description:
       "A mother-daughter literary partnership bridging education with the vibrant imagination of young authorship.",
-    url: "https://readpustak.com/founders",
+    url: "https://www.readpustakwithavni.com/founders",
     images: [
       {
         url: "/images/founders/neena-portrait.jpg",

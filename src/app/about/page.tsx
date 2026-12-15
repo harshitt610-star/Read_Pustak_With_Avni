@@ -28,20 +28,19 @@ import { teamData } from "@/data/team";
 import { TeamCard } from "@/components/team/TeamCard";
 import { PublishWithUsButton } from "@/components/publishing/PublishWithUsButton";
 import { BreadcrumbJsonLd, defaultFaqs } from "@/components/seo/JsonLd";
-import { WebDevelopmentSection } from "@/components/digital/WebDevelopmentSection";
 
 export const metadata: Metadata = {
-  title: "Book Publishing & Web Development in Lucknow | Read Pustak",
+  title: "Book Publishing & Editorial Support in India | Read Pustak",
   description:
-    "Explore the publishing mandate, author mentorship, and professional website and mobile app development services by Read Pustak Publications in Gomti Nagar, Lucknow, India.",
+    "Explore children's book publishing, first-time author mentorship, ISBN registration, cover design, and Amazon/Flipkart distribution by Read Pustak Publications in Lucknow, India (plans starting at ₹1,999).",
   alternates: {
-    canonical: "https://readpustak.com/about",
+    canonical: "https://www.readpustakwithavni.com/about",
   },
   openGraph: {
-    title: "About Read Pustak Publications | Mission & Publishing",
+    title: "Publishing & Editorial | Read Pustak Publications India",
     description:
-      "Where young imagination meets dedicated editorial craft and the enduring permanence of print.",
-    url: "https://readpustak.com/about",
+      "Where young imagination and first-time authors meet dedicated editorial craft, ISBN publishing, and the enduring permanence of print.",
+    url: "https://www.readpustakwithavni.com/about",
     images: [
       {
         url: "/images/avni/avni-desk-writing.jpg",
@@ -201,141 +200,6 @@ export default function PublishingEditorialPage() {
         </div>
       </section>
 
-      {/* 2. OUR STORY — Avni's Column & Neena's Column */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        <div className="bg-white rounded-2xl border border-border/80 shadow-editorial p-6 sm:p-10 lg:p-12 flex flex-col gap-10">
-          <SectionHeading
-            eyebrow="Origins & Creative Genesis"
-            title="Our Story"
-            subtitle="From a childhood writing desk to an inspiring publishing platform"
-            align="center"
-          />
-
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
-            {/* Left: Avni's Column */}
-            <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-[#FFF9F1] via-[#FAF0FF]/40 to-[#FFF9F1] border-2 border-gold/40 shadow-xs flex flex-col justify-between gap-6 group">
-              <div className="flex flex-col gap-4">
-                <div className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-md border-2 border-gold/50 bg-ivory-warm">
-                  <Image
-                    src="/images/avni/avni-desk-writing.jpg"
-                    alt="Young author Avni Chaturvedi sitting at her desk writing in notebooks"
-                    fill
-                    priority
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/85 via-transparent to-transparent opacity-80" />
-                  <div className="absolute bottom-3 left-3 right-3 text-white">
-                    <span className="text-[10px] uppercase font-sans font-bold tracking-widest text-gold block">
-                      Young Author&apos;s Desk
-                    </span>
-                    <p className="font-serif text-sm font-semibold">
-                      Avni Chaturvedi • The Creative Spark
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex flex-col gap-1">
-                  <span className="font-sans text-xs font-bold uppercase tracking-wider text-gold">
-                    Creative Genesis • Age 10
-                  </span>
-                  <h3 className="font-serif text-xl sm:text-2xl font-bold text-primary">
-                    Avni&apos;s Storytelling Journey
-                  </h3>
-                </div>
-
-                <p className="font-sans text-sm text-charcoal leading-relaxed">
-                  The seeds of Read Pustak were sown when Avni, at age ten, began
-                  filling notebooks with character sketches, moral fables, and
-                  observations of the natural world. Her passion for turning
-                  everyday curiosity into evocative prose represents the
-                  heartbeat of our movement.
-                </p>
-
-                <p className="font-sans text-sm text-charcoal leading-relaxed">
-                  Now the author of five published works—including <em>Emma Finds Her Solution</em>, <em>The Panch Tatva Tales</em>, <em>Ancient Answers for Modern Problems</em>, <em>Incredible Bharat</em>, and <em>My Little Squirrel</em>—she proves that age should never limit the depth of an idea.
-                </p>
-              </div>
-
-              <blockquote className="p-3.5 rounded-lg bg-lavender/60 border-l-4 border-gold font-serif italic text-xs sm:text-sm text-primary">
-                “Age should never limit imagination or the power of ideas.” — Avni
-              </blockquote>
-            </div>
-
-            {/* Right: Neena's Column */}
-            <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-[#FFF9F1] via-[#FAF0FF]/40 to-[#FFF9F1] border-2 border-gold/40 shadow-xs flex flex-col justify-between gap-6 group">
-              <div className="flex flex-col gap-4">
-                <div className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-md border-2 border-gold/50 bg-ivory-warm">
-                  <Image
-                    src="/images/founders/neena-desk.jpg"
-                    alt="Founder Neena Chaturvedi editing manuscripts at her desk"
-                    fill
-                    priority
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/85 via-transparent to-transparent opacity-80" />
-                  <div className="absolute bottom-3 left-3 right-3 text-white">
-                    <span className="text-[10px] uppercase font-sans font-bold tracking-widest text-gold block">
-                      Editorial Director&apos;s Desk
-                    </span>
-                    <p className="font-serif text-sm font-semibold">
-                      Neena Chaturvedi • Editorial Vision
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex flex-col gap-1">
-                  <span className="font-sans text-xs font-bold uppercase tracking-wider text-gold">
-                    Editorial Leadership • Gomti Nagar, Lucknow
-                  </span>
-                  <h3 className="font-serif text-xl sm:text-2xl font-bold text-primary">
-                    Neena&apos;s Publishing Mandate
-                  </h3>
-                </div>
-
-                <p className="font-sans text-sm text-charcoal leading-relaxed">
-                  Seeing her daughter&apos;s boundless creative dedication,
-                  publisher Neena Chaturvedi realized that countless children harbor
-                  similar literary sparks that simply need receptive encouragement
-                  and structured editorial stewardship.
-                </p>
-
-                <p className="font-sans text-sm text-charcoal leading-relaxed">
-                  Through <strong>Read Pustak Publications</strong>, she established
-                  a literary imprint that mentors young writers through every
-                  phase—developmental editing, illustration, ISBN cataloguing, and
-                  global distribution—ensuring their voices reach audiences with
-                  dignity.
-                </p>
-              </div>
-
-              <blockquote className="p-3.5 rounded-lg bg-lavender/60 border-l-4 border-gold font-serif italic text-xs sm:text-sm text-primary">
-                “Make reading a habit, writing an expression, and publishing an opportunity.” — Neena
-              </blockquote>
-            </div>
-          </div>
-
-          {/* Shared Closing Manifesto Banner */}
-          <div className="p-5 sm:p-6 rounded-xl bg-primary text-white border border-gold/40 text-center flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div className="flex items-center gap-3 text-left">
-              <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-gold shrink-0 border border-gold/40">
-                <Sparkles className="w-5 h-5" />
-              </div>
-              <p className="font-serif italic text-base sm:text-lg text-white font-medium">
-                “One vision, a love for books and a shared dream of making every story matter.”
-              </p>
-            </div>
-            <Link
-              href="/founders"
-              className="px-5 py-2.5 rounded-lg bg-gold text-primary font-sans text-xs sm:text-sm font-bold hover:bg-gold-light transition-colors whitespace-nowrap shrink-0"
-            >
-              Meet the Founders Profile
-            </Link>
-          </div>
-        </div>
-      </section>
-
       {/* 3. DIGITAL PRESENCE & FUTURE INNOVATIONS */}
       <section id="digital-innovations" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full scroll-mt-24">
         <div className="rounded-2xl bg-gradient-to-br from-primary via-[#260B46] to-primary text-white p-6 sm:p-10 lg:p-14 border-2 border-gold/50 shadow-editorial-hover relative overflow-hidden flex flex-col gap-10">
@@ -403,24 +267,6 @@ export default function PublishingEditorialPage() {
             <div className="shrink-0 flex flex-col sm:flex-row items-center gap-3">
               <PublishWithUsButton />
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. OUR TEAM: Meet the Team Behind Read Pustak with Avni */}
-      <section id="our-team" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full scroll-mt-24">
-        <div className="flex flex-col gap-10">
-          <SectionHeading
-            eyebrow="Our Team"
-            title="Meet the Team Behind Read Pustak with Avni"
-            subtitle="The passionate minds driving technical innovation, community outreach, and public communications."
-            align="center"
-          />
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {teamData.map((member) => (
-              <TeamCard key={member.id} member={member} />
-            ))}
           </div>
         </div>
       </section>
@@ -606,8 +452,23 @@ export default function PublishingEditorialPage() {
         </div>
       </section>
 
-      {/* 7.3 WEBSITE & APP DEVELOPMENT SERVICES */}
-      <WebDevelopmentSection />
+      {/* OUR TEAM: Meet the Team Behind Read Pustak with Avni */}
+      <section id="our-team" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full scroll-mt-24">
+        <div className="flex flex-col gap-10">
+          <SectionHeading
+            eyebrow="Our Team"
+            title="Meet the Team Behind Read Pustak with Avni"
+            subtitle="The passionate minds driving technical innovation, community outreach, and public communications."
+            align="center"
+          />
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {teamData.map((member) => (
+              <TeamCard key={member.id} member={member} />
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* 7.8 FREQUENTLY ASKED QUESTIONS (LUCKNOW & INDIA SEO) */}
       <section id="faq" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full scroll-mt-24">

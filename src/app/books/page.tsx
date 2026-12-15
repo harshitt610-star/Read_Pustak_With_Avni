@@ -14,13 +14,13 @@ export const metadata: Metadata = {
   description:
     "Explore 5 inspiring published children's books by young author Avni Chaturvedi: Emma Finds Her Solution, The Panch Tatva Tales, Ancient Answers for Modern Problems, Incredible Bharat, and My Little Squirrel. Available on Amazon & Flipkart India.",
   alternates: {
-    canonical: "https://readpustak.com/books",
+    canonical: "https://www.readpustakwithavni.com/books",
   },
   openGraph: {
     title: "Published Books by Avni Chaturvedi | Read Pustak Publications",
     description:
       "Explore 5 inspiring children's books by young author Avni Chaturvedi, rooted in Indian culture, curiosity, and mindfulness.",
-    url: "https://readpustak.com/books",
+    url: "https://www.readpustakwithavni.com/books",
     images: [
       {
         url: "/images/books/pancha-tatva-tales.jpg",

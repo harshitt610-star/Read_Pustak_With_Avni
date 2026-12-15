@@ -24,13 +24,13 @@ export const metadata: Metadata = {
   description:
     "Explore interactive storytelling masterclasses, creative writing boot camps, and school literacy drives conducted by young author Avni Chaturvedi across Lucknow and India.",
   alternates: {
-    canonical: "https://readpustak.com/workshops",
+    canonical: "https://www.readpustakwithavni.com/workshops",
   },
   openGraph: {
     title: "School Workshops & Storytelling Circles | Read Pustak with Avni",
     description:
       "Interactive storytelling drives, university collaborations (SRMU), foundation workshops (Let's Give Hope Foundation), and creative writing masterclasses by young author Avni Chaturvedi.",
-    url: "https://readpustak.com/workshops",
+    url: "https://www.readpustakwithavni.com/workshops",
     images: [
       {
         url: "/images/workshops/lets-give-hope-workshop.jpg",

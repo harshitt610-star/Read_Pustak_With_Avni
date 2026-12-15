@@ -101,7 +101,7 @@ export const FeedbackSection: React.FC<FeedbackSectionProps> = ({
       `*My Feedback / Review:*`,
       `${message.trim() || "Loved the books and the mission of Read Pustak with Avni!"}`,
       "",
-      `_Sent via readpustak.com_`,
+      `_Sent via www.readpustakwithavni.com_`,
     ].join("\n");
 
     return `https://wa.me/917068999555?text=${encodeURIComponent(text)}`;

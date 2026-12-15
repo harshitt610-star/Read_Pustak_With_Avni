@@ -46,7 +46,7 @@ export const LittleInkBigDreamsSection: React.FC = () => {
     const shareData = {
       title: "Little Ink, Big Dreams - Call for Entries | Read Pustak with Avni",
       text: "🌟 CALL FOR ENTRIES! 'Little Ink, Big Dreams' — A Quarterly Children's Literary Anthology. 100% Free Submission for young writers across India! Last Date: 12 Dec 2026.",
-      url: typeof window !== "undefined" ? window.location.href : "https://readpustak.com",
+      url: typeof window !== "undefined" ? window.location.href : "https://www.readpustakwithavni.com",
     };
 
     if (navigator.share) {

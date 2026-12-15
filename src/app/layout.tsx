@@ -8,13 +8,13 @@ import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { WebsiteAndOrgJsonLd, BooksJsonLd, FAQJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://readpustak.com"),
+  metadataBase: new URL("https://www.readpustakwithavni.com"),
   title: {
-    default: "Read Pustak with Avni | Turn Pages, Not Just Screens",
+    default: "Read Pustak with Avni | Children's Book Publisher & Young Author Platform India",
     template: "%s | Read Pustak with Avni",
   },
   description:
-    "Official portal of young author Avni Chaturvedi and Read Pustak Publications based in Gomti Nagar, Lucknow. Discover published children's books, school reading circles, creative writing workshops, and professional web development services in Lucknow, UP, India.",
+    "Official portal of young author Avni Chaturvedi and Read Pustak Publications in Gomti Nagar, Lucknow. Book publishing for children and first-time authors in India, ISBN & Amazon/Flipkart distribution, school workshops, and web development.",
   keywords: [
     "Read Pustak",
     "Read Pustak with Avni",
@@ -26,6 +26,10 @@ export const metadata: Metadata = {
     "Children Book Publisher Lucknow",
     "Publishing House in Lucknow",
     "Self Publishing India",
+    "Book Publishing for First-Time Authors India",
+    "Children's Book Publishing India",
+    "Publish a Book in India",
+    "Author Support India",
     "Young Author India",
     "Children Books India",
     "Website Development Lucknow",
@@ -55,16 +59,16 @@ export const metadata: Metadata = {
     telephone: false,
   },
   alternates: {
-    canonical: "https://readpustak.com",
+    canonical: "https://www.readpustakwithavni.com",
     languages: {
-      "en-IN": "https://readpustak.com",
-      "hi-IN": "https://readpustak.com",
+      "en-IN": "https://www.readpustakwithavni.com",
+      "hi-IN": "https://www.readpustakwithavni.com",
     },
   },
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://readpustak.com",
+    url: "https://www.readpustakwithavni.com",
     siteName: "Read Pustak with Avni",
     title: "Read Pustak with Avni | Publishing & Literary House in Lucknow, India",
     description:
@@ -99,8 +103,8 @@ export const metadata: Metadata = {
   other: {
     "geo.region": "IN-UP",
     "geo.placename": "Lucknow, Uttar Pradesh, India",
-    "geo.position": "26.8467;80.9462",
-    "ICBM": "26.8467, 80.9462",
+    "geo.position": "26.862410;81.020348",
+    "ICBM": "26.862410, 81.020348",
   },
 };
 
@@ -128,7 +132,7 @@ export default function RootLayout({
       </head>
       <body className="bg-[#FFF9F1] text-charcoal min-h-screen flex flex-col font-sans antialiased">
         <Header />
-        <main className="flex-1 pt-28 sm:pt-32 pb-20 md:pb-16 lg:pb-0">{children}</main>
+        <main className="flex-1 pt-24 sm:pt-28 pb-20 md:pb-16 lg:pb-0">{children}</main>
         <Footer />
         <MobileNav />
         <WhatsAppButton />

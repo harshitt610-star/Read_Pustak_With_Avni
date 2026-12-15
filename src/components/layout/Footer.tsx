@@ -80,7 +80,7 @@ const FooterComponent: React.FC = () => {
               </li>
               <li>
                 <Link
-                  href="/about#digital-services"
+                  href="/web-development"
                   className="hover:text-gold transition-colors inline-flex items-center gap-1.5"
                 >
                   <span>Web &amp; App Development</span>

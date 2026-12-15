@@ -21,13 +21,13 @@ export const metadata: Metadata = {
   description:
     "Connect with young author Avni Chaturvedi and educator Neena Chaturvedi for school workshops, author visits, book fairs, and publishing queries in Gomti Nagar, Lucknow & India.",
   alternates: {
-    canonical: "https://readpustak.com/contact",
+    canonical: "https://www.readpustakwithavni.com/contact",
   },
   openGraph: {
     title: "Contact Read Pustak Publications | Lucknow, India",
     description:
       "Get in touch for school literacy sessions, author invitations, and book collaborations.",
-    url: "https://readpustak.com/contact",
+    url: "https://www.readpustakwithavni.com/contact",
     images: [
       {
         url: "/images/author/meet-the-author-avni.jpg",

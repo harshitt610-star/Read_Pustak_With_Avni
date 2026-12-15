@@ -23,13 +23,13 @@ export const metadata: Metadata = {
   description:
     "Follow the inspiring journey of young author Avni Chaturvedi from age 10 in Lucknow, India: 5 published books, speaker at Lucknow Book Fair 2026, and social impact through literature.",
   alternates: {
-    canonical: "https://readpustak.com/avni-journey",
+    canonical: "https://www.readpustakwithavni.com/avni-journey",
   },
   openGraph: {
     title: "Avni's Literary Journey | Young Author Avni Chaturvedi",
     description:
       "From age 10 writing genesis to Amazon-verified author and national literary speaker. Discover Avni's milestones.",
-    url: "https://readpustak.com/avni-journey",
+    url: "https://www.readpustakwithavni.com/avni-journey",
     images: [
       {
         url: "/images/avni/avni-journey-hero.jpg",

@@ -21,13 +21,13 @@ export const metadata: Metadata = {
   description:
     "Explore verified literary honors of young author Avni Chaturvedi: 'उत्तर प्रदेश की बात' Mahasangam Honoree, Lucknow Book Fair 2026 Speaker, and SRMU literary partner.",
   alternates: {
-    canonical: "https://readpustak.com/achievements",
+    canonical: "https://www.readpustakwithavni.com/achievements",
   },
   openGraph: {
     title: "Achievements & Recognition | Read Pustak with Avni",
     description:
       "Honors and social impact by young author Avni Chaturvedi and Read Pustak Publications across Uttar Pradesh.",
-    url: "https://readpustak.com/achievements",
+    url: "https://www.readpustakwithavni.com/achievements",
     images: [
       {
         url: "/images/achievements/up-ki-baat-award.jpg",

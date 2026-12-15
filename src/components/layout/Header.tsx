@@ -22,7 +22,6 @@ import {
   School,
   Newspaper,
 } from "lucide-react";
-import { TopPromoBanner } from "@/components/promotions/TopPromoBanner";
 
 export interface NavItem {
   label: string;
@@ -32,7 +31,7 @@ export interface NavItem {
   description?: string;
 }
 
-// 1. Primary Direct Links for Desktop
+// 1. Primary Direct Links for Desktop (Order: 1, 2, 9, 8, 6, 3)
 export const primaryNavItems: NavItem[] = [
   { label: "Home", href: "/", icon: Home },
   {
@@ -42,22 +41,16 @@ export const primaryNavItems: NavItem[] = [
     icon: Users,
   },
   {
-    label: "Avni's Journey",
-    shortLabel: "Journey",
-    href: "/avni-journey",
-    icon: Feather,
+    label: "Publishing & Editorial",
+    shortLabel: "Publishing",
+    href: "/about",
+    icon: ScrollText,
   },
   {
-    label: "Explore Our Books",
-    shortLabel: "Our Books",
-    href: "/books",
-    icon: BookOpen,
-  },
-  {
-    label: "Beyond Books",
-    shortLabel: "Beyond Books",
-    href: "/beyond-books",
-    icon: Theater,
+    label: "Web & App Development",
+    shortLabel: "Web & App",
+    href: "/web-development",
+    icon: Laptop,
   },
   {
     label: "Workshops",
@@ -65,27 +58,33 @@ export const primaryNavItems: NavItem[] = [
     href: "/workshops",
     icon: School,
   },
+  {
+    label: "Avni's Journey",
+    shortLabel: "Journey",
+    href: "/avni-journey",
+    icon: Feather,
+  },
 ];
 
-// 2. Editorial & Community Dropdown Links for Desktop
+// 2. Editorial & Community Dropdown Links for Desktop (Order: 4, 5, 7, 10, 11, 12)
 export const moreNavItems: NavItem[] = [
+  {
+    label: "Explore Our Books",
+    href: "/books",
+    icon: BookOpen,
+    description: "Published children's books & stories by Avni",
+  },
+  {
+    label: "Beyond Books",
+    href: "/beyond-books",
+    icon: Theater,
+    description: "Theatre, Model UN & creative expression",
+  },
   {
     label: "Media & Press Room",
     href: "/media",
     icon: Newspaper,
     description: "Newspaper clippings, press features & event videos",
-  },
-  {
-    label: "Publishing & Editorial",
-    href: "/about",
-    icon: ScrollText,
-    description: "Read Pustak Publications story & mandate",
-  },
-  {
-    label: "Web & App Development",
-    href: "/about#digital-services",
-    icon: Laptop,
-    description: "Websites, mobile apps & technical solutions",
   },
   {
     label: "Our Initiatives",
@@ -107,7 +106,7 @@ export const moreNavItems: NavItem[] = [
   },
 ];
 
-// 3. Complete 10-Item Structured List for Mobile & Global Directory
+// 3. Complete 12-Item Structured List for Navigation Folio (1, 2, 9, 8, 6, 3, 4, 5, 7, 10, 11, 12)
 export const allNavItems: NavItem[] = [
   ...primaryNavItems,
   ...moreNavItems,
@@ -194,7 +193,6 @@ const HeaderComponent: React.FC = () => {
             : "bg-[#FFF9F1]/95 backdrop-blur-sm border-b border-border/40"
         }`}
       >
-        <TopPromoBanner />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-20">
             {/* Logo & Brand Name */}
@@ -223,18 +221,18 @@ const HeaderComponent: React.FC = () => {
             </Link>
 
             {/* Desktop Navigation */}
-            <nav className="hidden lg:flex items-center gap-0.5 xl:gap-2">
+            <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1.5">
               {primaryNavItems.map((item) => {
                 const isActive =
                   item.href === "/"
                     ? pathname === "/"
-                    : pathname.startsWith(item.href);
+                    : !item.href.includes("#") && pathname.startsWith(item.href);
 
                 return (
                   <Link
                     key={item.href}
                     href={item.href}
-                    className={`px-2 xl:px-3 py-2 rounded-md font-sans text-xs xl:text-sm font-medium transition-all relative ${
+                    className={`px-2 xl:px-2.5 py-2 rounded-md font-sans text-xs xl:text-[13px] font-medium transition-all relative whitespace-nowrap ${
                       isActive
                         ? "text-primary font-bold"
                         : "text-charcoal-muted hover:text-primary hover:bg-lavender/40"

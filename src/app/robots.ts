@@ -36,8 +36,8 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
     ],
-    sitemap: "https://readpustak.com/sitemap.xml",
-    host: "https://readpustak.com",
+    sitemap: "https://www.readpustakwithavni.com/sitemap.xml",
+    host: "https://www.readpustakwithavni.com",
   };
 }
 

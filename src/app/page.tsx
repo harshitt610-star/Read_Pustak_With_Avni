@@ -20,7 +20,7 @@ import { booksData } from "@/data/books";
 import { BookCard } from "@/components/books/BookCard";
 import { PaginatedBookGrid } from "@/components/books/PaginatedBookGrid";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { LittleInkBigDreamsSection } from "@/components/home/LittleInkBigDreamsSection";
+import { WebDevelopmentSection } from "@/components/digital/WebDevelopmentSection";
 import { FeedbackSection } from "@/components/feedback/FeedbackSection";
 
 export const metadata: Metadata = {
@@ -28,13 +28,13 @@ export const metadata: Metadata = {
   description:
     "Official website of young author Avni Chaturvedi and Read Pustak Publications in Gomti Nagar, Lucknow. Discover published children's books, school reading workshops, self-publishing mentorship, and digital solutions in India.",
   alternates: {
-    canonical: "https://readpustak.com",
+    canonical: "https://www.readpustakwithavni.com",
   },
   openGraph: {
-    title: "Read Pustak with Avni | Book Publishing & Young Author Lucknow, India",
+    title: "Read Pustak with Avni | Children's Book Publishing & Young Author India",
     description:
-      "Premier independent children's book publisher and young author platform in Gomti Nagar, Lucknow, India. Inspiring youth to read, write, and publish.",
-    url: "https://readpustak.com",
+      "Premier independent children's book publisher and first-time author platform in Gomti Nagar, Lucknow, India. Inspiring youth to read, write, and publish.",
+    url: "https://www.readpustakwithavni.com",
     images: [
       {
         url: "/images/author/meet-the-author-avni.jpg",
@@ -242,11 +242,6 @@ export default function HomePage() {
       </section>
 
       {/* ========================================================= */}
-      {/* 2.5 SPECIAL FEATURE: LITTLE INK, BIG DREAMS ANTHOLOGY     */}
-      {/* ========================================================= */}
-      <LittleInkBigDreamsSection />
-
-      {/* ========================================================= */}
       {/* 3. EXPLORE OUR BOOKS — Clean, Scannable 4-Book Grid       */}
       {/* ========================================================= */}
       <section id="books" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
@@ -272,8 +267,45 @@ export default function HomePage() {
             compact={true}
             featuredId="my-little-squirrel"
           />
+
+          {/* SXO Conversion Strip: Book Publishing for First-Time Authors & Children */}
+          <div className="rounded-2xl bg-gradient-to-r from-[#FAF0FF] via-white to-[#FFF9F1] border-2 border-gold/40 p-5 sm:p-7 shadow-xs flex flex-col md:flex-row items-center justify-between gap-5">
+            <div className="flex flex-col gap-1.5 text-center md:text-left">
+              <span className="inline-flex items-center justify-center md:justify-start gap-1.5 text-[11px] font-sans font-bold uppercase tracking-widest text-gold">
+                <Feather className="w-3.5 h-3.5 text-gold" />
+                <span>Book Publishing &amp; Author Support India</span>
+              </span>
+              <h3 className="font-serif text-xl sm:text-2xl font-bold text-primary">
+                Publish Your Book — From ₹1,999
+              </h3>
+              <p className="font-sans text-xs sm:text-sm text-charcoal-muted max-w-2xl leading-relaxed">
+                Dedicated mentorship for children, students, and first-time authors: editing, cover design, ISBN registration, printing, and Amazon &amp; Flipkart distribution.
+              </p>
+            </div>
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 shrink-0 w-full md:w-auto">
+              <Link
+                href="/about#publishing-plans"
+                className="px-5 py-3 rounded-xl bg-primary hover:bg-primary-hover text-white font-sans text-xs sm:text-sm font-bold flex items-center justify-center gap-2 shadow-xs transition-colors"
+              >
+                <BookOpen className="w-4 h-4 text-gold" />
+                <span>View Publishing Plans</span>
+              </Link>
+              <Link
+                href="/contact"
+                className="px-5 py-3 rounded-xl bg-white hover:bg-lavender text-primary border border-gold/50 font-sans text-xs sm:text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors"
+              >
+                <span>Enquire Now</span>
+                <ArrowRight className="w-3.5 h-3.5 text-gold" />
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
+
+      {/* ========================================================= */}
+      {/* 3.5 WEBSITE & APP DEVELOPMENT SERVICES                    */}
+      {/* ========================================================= */}
+      <WebDevelopmentSection />
 
       {/* ========================================================= */}
       {/* 4. SLIM RECOGNITION STRIP — Trust & Accolades Bar         */}
@@ -437,7 +469,7 @@ export default function HomePage() {
           <div className="pt-4 border-t border-primary/10 flex flex-col sm:flex-row items-center justify-between gap-4 w-full max-w-xl text-xs text-charcoal">
             <div className="flex items-center gap-2 text-charcoal-muted">
               <MapPin className="w-4 h-4 text-gold shrink-0" />
-              <span>Gomti Nagar, Lucknow, India</span>
+              <span>1/114, Vastu Khand, Gomti Nagar, Lucknow, India</span>
             </div>
 
             <div className="flex items-center gap-3">

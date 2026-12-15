@@ -24,13 +24,13 @@ export const metadata: Metadata = {
   description:
     "Explore school workshops, storytelling circles, Model UN diplomacy, and community reading drives with young author Avni Chaturvedi in Lucknow & India.",
   alternates: {
-    canonical: "https://readpustak.com/beyond-books",
+    canonical: "https://www.readpustakwithavni.com/beyond-books",
   },
   openGraph: {
     title: "Beyond Books | Theatre, Model UN & Outreach",
     description:
       "Explore youth theatre, diplomacy, and storytelling workshops conducted by young author Avni Chaturvedi across schools and NGOs.",
-    url: "https://readpustak.com/beyond-books",
+    url: "https://www.readpustakwithavni.com/beyond-books",
     images: [
       {
         url: "/images/glimpses/srmu-workshop-poster.jpg",
