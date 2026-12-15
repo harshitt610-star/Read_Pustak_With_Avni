@@ -75,6 +75,138 @@ export default function AchievementsPage() {
         </div>
       </section>
 
+      {/* 1.5 A MEMORABLE LITERARY MEETING — HON'BLE DEPUTY CM & SMT. NAMRATA PATHAK JI */}
+      <section id="memorable-literary-meeting" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full scroll-mt-24">
+        <div className="bg-gradient-to-br from-[#FFF9F1] via-white to-[#FAF0FF]/60 rounded-2xl sm:rounded-3xl border-2 border-gold/50 shadow-editorial p-6 sm:p-10 lg:p-12 flex flex-col gap-8">
+          <div className="flex flex-col gap-3">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold/20 border border-gold/50 text-primary text-xs font-sans font-bold uppercase tracking-wider self-start">
+              <Sparkles className="w-3.5 h-3.5 text-gold fill-gold" />
+              <span>A Moment of Pride for Read Pustak with Avni Publishing</span>
+            </div>
+            <h2 className="font-serif text-2xl sm:text-4xl font-bold text-primary tracking-tight">
+              A Memorable Literary Meeting
+            </h2>
+            <p className="font-serif italic text-base sm:text-lg text-gold font-medium">
+              “A moment to cherish. A blessing to remember. An inspiration to keep writing!”
+            </p>
+          </div>
+
+          {/* 3-Photo Responsive Gallery */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* Photo 1: Avni with Deputy CM */}
+            <article className="bg-white rounded-2xl border border-border/80 shadow-xs overflow-hidden flex flex-col group">
+              <div className="relative aspect-[3/4] w-full bg-ivory-warm overflow-hidden">
+                <Image
+                  src="/images/achievements/deputy-cm-brajesh-pathak-meeting-1.jpg"
+                  alt="Young author Avni Chaturvedi presenting her five authored books to Hon'ble Deputy CM of Uttar Pradesh Shri Brajesh Pathak Ji"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover object-top group-hover:scale-103 transition-transform duration-500"
+                />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <span className="inline-block px-3 py-1 rounded-full bg-primary/90 text-gold text-[11px] font-sans font-bold shadow-sm">
+                    Avni with Deputy CM
+                  </span>
+                </div>
+              </div>
+              <div className="p-4 flex flex-col gap-1">
+                <h3 className="font-serif text-base font-bold text-primary">
+                  A Moment of Pride
+                </h3>
+                <p className="font-sans text-xs text-charcoal-muted leading-relaxed">
+                  Presenting all five authored books to Hon&apos;ble Deputy Chief Minister Shri Brajesh Pathak Ji on 7 December 2026.
+                </p>
+              </div>
+            </article>
+
+            {/* Photo 2: Presenting the Books */}
+            <article className="bg-white rounded-2xl border border-border/80 shadow-xs overflow-hidden flex flex-col group">
+              <div className="relative aspect-[3/4] w-full bg-ivory-warm overflow-hidden">
+                <Image
+                  src="/images/achievements/deputy-cm-brajesh-pathak-meeting-2.jpg"
+                  alt="Shri Brajesh Pathak Ji receiving Avni Chaturvedi's published books including My Little Squirrel and Incredible Bharat"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover object-top group-hover:scale-103 transition-transform duration-500"
+                />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <span className="inline-block px-3 py-1 rounded-full bg-primary/90 text-gold text-[11px] font-sans font-bold shadow-sm">
+                    Five Books Presented
+                  </span>
+                </div>
+              </div>
+              <div className="p-4 flex flex-col gap-1">
+                <h3 className="font-serif text-base font-bold text-primary">
+                  Warm Wishes &amp; Encouragement
+                </h3>
+                <p className="font-sans text-xs text-charcoal-muted leading-relaxed">
+                  Receiving blessings, appreciation, and warm wishes for Read Pustak with Avni Publishing.
+                </p>
+              </div>
+            </article>
+
+            {/* Photo 3: Avni with Namrata Pathak Ji */}
+            <article className="bg-white rounded-2xl border border-border/80 shadow-xs overflow-hidden flex flex-col group">
+              <div className="relative aspect-[3/4] w-full bg-ivory-warm overflow-hidden">
+                <Image
+                  src="/images/achievements/namrata-pathak-my-little-squirrel.jpg"
+                  alt="Young author Avni Chaturvedi presenting her book My Little Squirrel to Smt. Namrata Pathak Ji"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover object-top group-hover:scale-103 transition-transform duration-500"
+                />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <span className="inline-block px-3 py-1 rounded-full bg-primary/90 text-gold text-[11px] font-sans font-bold shadow-sm">
+                    Avni with Namrata Pathak Ji
+                  </span>
+                </div>
+              </div>
+              <div className="p-4 flex flex-col gap-1">
+                <h3 className="font-serif text-base font-bold text-primary">
+                  Grace, Blessings &amp; Inspiration
+                </h3>
+                <p className="font-sans text-xs text-charcoal-muted leading-relaxed">
+                  Presenting <em>My Little Squirrel</em> to Smt. Namrata Pathak Ji and receiving her kind words of encouragement.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          {/* Two-Column Story Cards */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div className="bg-white rounded-2xl border border-gold/30 p-6 flex flex-col gap-3 shadow-xs">
+              <span className="text-xs font-sans font-bold uppercase tracking-wider text-gold">
+                Meeting Hon&apos;ble Deputy CM Shri Brajesh Pathak Ji
+              </span>
+              <p className="font-sans text-sm text-charcoal leading-relaxed">
+                A truly memorable and proud moment for <strong>Read Pustak with Avni Publishing</strong>! Young author <strong>Avni Chaturvedi</strong> had the wonderful opportunity to meet the Hon&apos;ble Deputy Chief Minister of Uttar Pradesh, <strong>Shri Brajesh Pathak Ji</strong>, and <strong>Smt. Namrata Pathak Ji</strong>.
+              </p>
+              <p className="font-sans text-sm text-charcoal leading-relaxed">
+                During this special meeting, Avni had the privilege of presenting her five authored books and receiving their blessings, encouragement, and warm wishes. At Read Pustak with Avni Publishing, we believe that every book carries a story, every author has a dream, and every word has the power to inspire.
+              </p>
+              <span className="font-serif italic text-xs text-primary font-semibold pt-1">
+                — Team Read Pustak with Avni
+              </span>
+            </div>
+
+            <div className="bg-lavender/50 rounded-2xl border border-primary/15 p-6 flex flex-col gap-3 shadow-xs">
+              <span className="text-xs font-sans font-bold uppercase tracking-wider text-primary">
+                🌸 A Moment of Pride &amp; Recognition — Smt. Namrata Pathak Ji
+              </span>
+              <p className="font-sans text-sm text-charcoal leading-relaxed">
+                Young author <strong>Avni Chaturvedi</strong> had the honour of presenting her book <em>My Little Squirrel</em> to <strong>Smt. Namrata Pathak Ji</strong>.
+              </p>
+              <p className="font-sans text-sm text-charcoal leading-relaxed">
+                We are truly grateful for her kind appreciation and encouraging words for Avni&apos;s literary journey, which began at the age of just 10. Her recognition inspires us to continue nurturing young writers and spreading the joy of reading and writing. Thank you for your encouragement and best wishes!
+              </p>
+              <span className="font-serif italic text-xs text-primary font-semibold pt-1">
+                — Read Pustak with Avni Publishing
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 2. VERIFIED LITERARY ACHIEVEMENTS */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="flex flex-col gap-8">
@@ -94,7 +226,7 @@ export default function AchievementsPage() {
                 Published Author of Five Books
               </h3>
               <p className="font-sans text-sm text-charcoal leading-relaxed">
-                Authored and published four distinct works: <em>Emma Finds Her Solution</em> (2023), <em>The Panch Tatva Tales</em> (2025), <em>Ancient Answers for Modern Problems</em> (2026), and <em>Incredible Bharat</em> (2026).
+                Authored and published five distinct works: <em>Emma Finds Her Solution</em> (2023), <em>The Panch Tatva Tales</em> (2025), <em>Ancient Answers for Modern Problems</em> (2026), <em>Incredible Bharat</em> (2026), and <em>My Little Squirrel</em> (2026).
               </p>
             </div>
 

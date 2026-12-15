@@ -16,6 +16,62 @@ export interface MediaItem {
 
 export const mediaData: MediaItem[] = [
   // ==========================================
+  // 0. MEMORABLE LITERARY MEETING (DEC 2026)
+  // ==========================================
+  {
+    id: "meeting-deputy-cm-brajesh-pathak-1",
+    type: "photo",
+    category: "moments",
+    categoryLabel: "A Moment of Pride",
+    title: "Avni Chaturvedi with Hon'ble Deputy CM Shri Brajesh Pathak Ji",
+    publicationOrSource: "Read Pustak with Avni Publishing",
+    date: "7 December 2026",
+    src: "/images/achievements/deputy-cm-brajesh-pathak-meeting-1.jpg",
+    aspect: "portrait",
+    caption:
+      "Young author Avni Chaturvedi presenting her five authored books to the Hon'ble Deputy Chief Minister of Uttar Pradesh, Shri Brajesh Pathak Ji, and receiving his blessings and warm wishes.",
+    highlights: [
+      "Presented all five published books to Hon'ble Deputy CM Shri Brajesh Pathak Ji",
+      "A moment to cherish, a blessing to remember, and an inspiration to keep writing",
+    ],
+    featured: true,
+  },
+  {
+    id: "meeting-deputy-cm-brajesh-pathak-2",
+    type: "photo",
+    category: "moments",
+    categoryLabel: "A Moment of Pride",
+    title: "Presenting Five Authored Books to Shri Brajesh Pathak Ji",
+    publicationOrSource: "Read Pustak with Avni Publishing",
+    date: "7 December 2026",
+    src: "/images/achievements/deputy-cm-brajesh-pathak-meeting-2.jpg",
+    aspect: "portrait",
+    caption:
+      "Shri Brajesh Pathak Ji admiring Avni's authored titles including Emma Finds Her Solution, Incredible Bharat, and My Little Squirrel.",
+    highlights: [
+      "Encouragement for young writers and Read Pustak with Avni Publishing",
+    ],
+    featured: true,
+  },
+  {
+    id: "meeting-namrata-pathak-my-little-squirrel",
+    type: "photo",
+    category: "moments",
+    categoryLabel: "Grace & Inspiration",
+    title: "Presenting 'My Little Squirrel' to Smt. Namrata Pathak Ji",
+    publicationOrSource: "Read Pustak with Avni Publishing",
+    date: "7 December 2026",
+    src: "/images/achievements/namrata-pathak-my-little-squirrel.jpg",
+    aspect: "portrait",
+    caption:
+      "Young author Avni Chaturvedi presenting her book 'My Little Squirrel' to Smt. Namrata Pathak Ji and receiving her kind appreciation for Avni's literary journey that began at age 10.",
+    highlights: [
+      "Warm appreciation for Avni's literary journey since age 10",
+      "Encouragement for nurturing young writers across India",
+    ],
+    featured: true,
+  },
+  // ==========================================
   // 1. NEWSPAPER CUTTINGS & PRINT COVERAGE
   // ==========================================
   {

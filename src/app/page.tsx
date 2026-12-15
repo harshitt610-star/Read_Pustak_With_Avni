@@ -325,6 +325,9 @@ export default function HomePage() {
 
             {/* Accolades Pills */}
             <div className="flex flex-wrap items-center justify-center gap-3">
+              <span className="px-3.5 py-1.5 rounded-full bg-gold/20 border border-gold/50 text-xs font-semibold text-gold-light">
+                Blessed by UP Deputy CM Shri Brajesh Pathak Ji
+              </span>
               <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-medium text-white/95">
                 &apos;उत्तर प्रदेश की बात&apos; Mahasangam Honoree
               </span>
